@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11101b">
+  <meta name="description" content="Meow Mix — уютное Discord-сообщество. Заходи к нам!">
+  <title>Meow Mix — уютный уголок Discord</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#100f19;--panel:#1a1927;--muted:#aaa8bc;--text:#f7f5ff;--pink:#ff8fc7;--purple:#a995ff;--line:rgba(255,255,255,.09)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(169,149,255,.16),transparent 34%),radial-gradient(ellipse at 8% 35%,rgba(255,143,199,.10),transparent 30%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{height:82px;display:flex;align-items:center;border-bottom:1px solid var(--line);backdrop-filter:blur(16px);position:relative;z-index:2}
+    nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{display:flex;gap:12px;align-items:center;font-weight:800;letter-spacing:.3px;font-size:19px}
+    .logo{width:42px;height:42px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),var(--purple));font-size:23px;box-shadow:0 8px 30px #ff8fc733}
+    .navlinks{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:14px}.navlinks a:hover{color:white}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:14px;background:linear-gradient(110deg,#ff8fc7,#ad98ff);color:#171321;font-weight:800;font-size:14px;box-shadow:0 10px 30px #bb8df52b;transition:.2s}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.07)}.btn.secondary{background:rgba(255,255,255,.06);color:var(--text);border:1px solid var(--line);box-shadow:none}
+    .hero{min-height:640px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:55px;padding:75px 0 90px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid #ff8fc744;border-radius:999px;color:#ffc2df;background:#ff8fc711;font-size:12px;font-weight:700;letter-spacing:.5px}
+    h1{font-size:clamp(44px,6.3vw,76px);line-height:1.04;letter-spacing:-3.8px;margin:23px 0 20px;font-weight:800}
+    h1 span{background:linear-gradient(100deg,var(--pink),#b9a7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:520px;color:var(--muted);font-size:17px;line-height:1.8;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+    .tiny{font-size:12px;color:#858298;margin-top:18px}
+    .art{position:relative;min-height:410px;display:grid;place-items:center}
+    .orb{width:min(370px,78vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 25%,#ffd1e7,#b49cff 48%,#6551a8 75%);box-shadow:0 0 100px #b18eff2e;position:relative;display:grid;place-items:center}
+    .cat{font-size:clamp(150px,22vw,235px);filter:drop-shadow(0 22px 18px #3a245b55);transform:rotate(-7deg);user-select:none}
+    .float{position:absolute;background:#211e32;border:1px solid var(--line);padding:13px 17px;border-radius:17px;box-shadow:0 15px 40px #0005;font-size:13px;color:#e9e4fa}
+    .float.one{top:48px;left:-3px;transform:rotate(-7deg)}.float.two{right:-12px;bottom:48px;transform:rotate(6deg)}
+    .spark{position:absolute;color:#ffd2e8;font-size:27px}.s1{top:35px;right:60px}.s2{bottom:42px;left:25px;font-size:20px}
+    .section{padding:55px 0 95px}.section-head{text-align:center;margin-bottom:35px}.kicker{color:var(--pink);font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+    h2{font-size:clamp(28px,4vw,40px);letter-spacing:-1.5px;margin:10px 0}.sub{color:var(--muted);font-size:15px;line-height:1.7}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:25px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#211f30cc,#171622cc);min-height:185px}
+    .card-icon{width:45px;height:45px;display:grid;place-items:center;border-radius:14px;background:#ff8fc719;font-size:23px;margin-bottom:18px}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+    .join{padding:40px;border-radius:28px;border:1px solid #d5b2ff33;background:radial-gradient(circle at 90% 0%,#a995ff22,transparent 35%),linear-gradient(120deg,#292139,#1b1929);display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .join h2{margin:0 0 9px}.join p{color:var(--muted);margin:0;font-size:14px}
+    footer{border-top:1px solid var(--line);padding:27px 0;color:#88859b;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;align-items:center}.foot strong{color:#dcd6ed}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,560px)}header{height:70px}.navlinks{display:none}.hero{grid-template-columns:1fr;text-align:center;gap:15px;padding:65px 0 55px;min-height:auto}.hero-copy{display:flex;flex-direction:column;align-items:center}h1{letter-spacing:-2.5px;margin-top:20px}.lead{font-size:15px}.art{min-height:330px}.orb{width:270px}.cat{font-size:175px}.float.one{left:0;top:25px}.float.two{right:0;bottom:20px}.cards{grid-template-columns:1fr}.card{min-height:0}.section{padding:35px 0 65px}.join{padding:28px 22px;flex-direction:column;text-align:center}.join .btn{width:100%}.foot{flex-direction:column;text-align:center}}
+    @media(min-width:761px) and (max-width:980px){.hero{gap:20px}.float.two{right:-3px}.cards{gap:12px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#"><span class="logo">🐾</span><span>MEOW MIX</span></a>
+  <div class="navlinks"><a href="#about">О сервере</a><a href="#features">Что внутри</a><a href="#join">Присоединиться</a></div>
+  <a class="btn" href="https://discord.gg/meow-mixf" target="_blank" rel="noopener">Открыть Discord ↗</a>
+</nav></div></header>
+<main>
+  <section class="wrap hero">
+    <div class="hero-copy">
+      <div class="eyebrow">✦ ТВОЙ УЮТНЫЙ УГОЛОК В DISCORD</div>
+      <h1>Больше общения.<br><span>Больше мяу.</span></h1>
+      <p class="lead">Добро пожаловать в Meow Mix — место, где можно найти компанию, пообщаться, поделиться мемами и просто хорошо провести время.</p>
+      <div class="actions"><a class="btn" href="https://discord.gg/meow-mixf" target="_blank" rel="noopener">🐱 Залететь на сервер</a><a class="btn secondary" href="#about">Узнать больше</a></div>
+      <div class="tiny">✧ Открывай Discord и присоединяйся к нашей компании</div>
+    </div>
+    <div class="art" aria-label="Декоративный котик"><span class="spark s1">✦</span><span class="spark s2">✧</span><div class="orb"><div class="cat">🐈</div></div><div class="float one">♡ уютная атмосфера</div><div class="float two">мяу-мяу ✨</div></div>
+  </section>
+  <section class="section" id="about"><div class="wrap">
+    <div class="section-head"><div class="kicker">WELCOME TO MEOW MIX</div><h2>Тут каждый найдёт своё место</h2><p class="sub">Небольшой уютный уголок для общения и хорошего настроения.</p></div>
+    <div class="cards" id="features">
+      <article class="card"><div class="card-icon">💬</div><h3>Живое общение</h3><p>Знакомься с новыми людьми, общайся в чатах и находи единомышленников.</p></article>
+      <article class="card"><div class="card-icon">🎮</div><h3>Игры и движ</h3><p>Обсуждай любимые игры, делись моментами и собирай компанию.</p></article>
+      <article class="card"><div class="card-icon">🐾</div><h3>Котячий вайб</h3><p>Немного милоты, мемов и приятной атмосферы каждый день.</p></article>
+    </div>
+  </div></section>
+  <section class="wrap section" id="join"><div class="join"><div><div class="kicker">ТЫ НАМ НУЖЕН</div><h2>Залетай в Meow Mix 🐈</h2><p>Нажми на кнопку и присоединяйся к нашему Discord-серверу.</p></div><a class="btn" href="https://discord.gg/meow-mixf" target="_blank" rel="noopener">Присоединиться ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><strong>🐾 MEOW MIX</strong><span>Сделано с любовью и щепоткой мяу · <a href="https://discord.gg/meow-mixf" target="_blank" rel="noopener">Discord</a></span></div></footer>
+</body>
+</html>
